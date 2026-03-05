@@ -1,0 +1,17 @@
+h1{
+    color:hsl(280, 70%, 30%);
+    
+}
+h2 /*Estilização de tags possui o menor nivel de especifidade*/{
+    color: hwb(269 11% 22%);
+}
+
+/* ID(#) é mais especifico do elemento então ele tem uma prioridade maior na hora da estilização em relação a classes e tags*/
+#id{
+    color:oklch(.68 .33 327);
+} 
+
+/* Uma classe tem maior prioridade sobre estilização de tags mas estilo inline e ids são priorizados sobre ela */
+.classe{
+    color: hwb(201   100 100);
+}

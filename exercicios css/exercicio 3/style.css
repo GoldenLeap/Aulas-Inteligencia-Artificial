@@ -1,0 +1,23 @@
+header, main, footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.cta{
+    background-image: url('fundo.png');
+    display: flex;
+    flex-flow: column wrap;
+    flex: auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #f2f2f2;
+    padding:20vh;
+
+}
+
+footer{
+    background-color: black;
+    color: #f2f2f2;
+}

@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px; 
+}
+
+.chat {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+    
+ 
+    height: 400px;       
+    overflow-y: auto;      
+    padding-right: 10px;    
+    scroll-behavior: smooth; 
+}
+
+.chat::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 10px;
+}
+.title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.msg-box {
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #ddd;
+    min-height: 80px;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.quest {
+    align-self: flex-end;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-bottom-right-radius: 2px;
+}
+
+.result {
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+}
+
+.positivo { border-left: 8px solid #28a745; background-color: #e8f5e9; }
+.negativo { border-left: 8px solid #dc3545; background-color: #fdecea; }
+.neutro   { border-left: 8px solid #ffc107; background-color: #fff9e6; }
+
+.prompt-area {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+#prompt {
+    flex: 1;
+    padding: 15px;
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    resize: none;
+    height: 100px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#prompt:focus {
+    border-color: #007bff;
+}
+
+.confirm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.confirm:hover {
+    background-color: #0056b3;
+    transform: scale(1.1);
+}
+
+.confirm:active {
+    transform: scale(0.9);
+}
+
+.hidden{
+    display: none;
+}
+@media (max-width: 480px) {
+    main {
+        width: 100%;
+    }
+    
+    .prompt-area {
+        flex-direction: column;
+    }
+
+    .confirm {
+        width: 100%;
+        border-radius: 10px;
+    }
+}

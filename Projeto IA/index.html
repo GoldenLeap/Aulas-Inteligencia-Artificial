@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Analise de sentimentos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@main/css/iconoir.css" />
+</head>
+
+<body>
+    <main>
+        <h1 class="title"> Sistema de Análise de Sentimentos </h1>
+        <div class="chat">
+            <div class="msg-box quest" id="mensagem">
+                ...
+            </div>
+            <div class="msg-box result" id="resposta">
+                ...
+            </div>
+        </div>
+        
+
+        <div class="prompt-area">
+            <textarea name="prompt" placeholder="Escreva uma mensagem..." id="prompt"></textarea>
+            <button class="confirm" onclick="sendPrompt()"><i class="iconoir-check"></i></button>
+        </div>
+
+
+    </main>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
