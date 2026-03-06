@@ -6,6 +6,13 @@
     box-sizing: border-box; 
 }
 
+.placeholder {
+    text-align: center;
+    color: #aaa;
+    font-style: italic;
+
+}
+
 body {
     font-family: 'Inter', sans-serif;
     background-color: #f4f7f6;
@@ -139,4 +146,9 @@ main {
         width: 100%;
         border-radius: 10px;
     }
+}
+
+.confirm i{
+    user-select: none;
+
 }
